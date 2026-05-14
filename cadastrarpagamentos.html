@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cadastro de Pagamentos</title>
+
+    <link rel="stylesheet" href="styleForm.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+       
+        <img src="logotipo.png" alt="Logo da empresa" class="logo">
+
+       
+        <h1>Cadastro de Pagamentos</h1>
+
+        
+        <form action="cadastrarpagamentos.php" method="post" class="formulario">
+
+            <div class="campo">
+                <label for="crm_medico">CRM_Médico</label>
+                <input type="text" id="crm_medico" name="crm_medico" required>
+            </div>
+            
+
+           
+            <div class="campo">
+                <label for="salario">Salário</label>
+                <input type="text" id="salario" name="salario" required>
+            </div>
+
+            <button type="submit" class="btn-cadastrar">
+                Cadastrar
+            </button>
+            
+        </form>
+
+         <br><hr><br>
+
+        <form action="deletarpagamentos.php" method="POST" class="formulario">
+
+            <div class="campo">
+                <label for="crm_medico">Para Deletar o Pagamento, digite o CRM:</label>
+                <input type="text" id="crm_medico" name="crm_medico" required>
+
+            </div>
+
+            <button type="submit" class="btn-cadastrar">
+                Deletar
+            </button>
+
+            </button>
+        </form>
+
+    </main>
+
+</body>
+
+</html>

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cadastro de Pacientes</title>
+
+    <link rel="stylesheet" href="styleForm.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+       
+        <img src="logotipo.png" alt="Logo da empresa" class="logo">
+
+       
+        <h1>Cadastro de Pacientes</h1>
+
+        
+        <form action="cadastrarpacientes.php" method="post" class="formulario">
+
+            <div class="campo">
+                <label for="cpf">Cpf</label>
+                <input type="text" id="cpf" name="cpf" required>
+            </div>
+            
+
+           
+            <div class="campo">
+                <label for="nome">Nome</label>
+                <input type="text" id="nome" name="nome" required>
+            </div>
+
+            
+            <div class="campo">
+                <label for="sobrenome">Sobrenome</label>
+                <input type="text" id="sobrenome" name="sobrenome" required>
+            </div>
+
+            
+            <div class="campo">
+                <label for="idade">Idade</label>
+                <input type="text" id="idade" name="idade" required>
+            </div>
+
+            
+            <div class="campo">
+                <label for="altura">Altura</label>
+                <input type="text" id="altura" name="altura" required>
+            </div>
+
+            <div class="campo">
+                <label for="peso">Peso</label>
+                <input type="text" id="peso" name="peso" required>
+            </div>
+
+            
+            </div>
+
+            <div class="campo">
+                <label for="parto">Parto</label>
+                <select id="parto" name="parto" required>
+                <option value = "" selected disabled hidden>Selecione</option>
+                <option value="normal">Normal</option>
+                <option value="cesarea">Cesárea</option>
+                </select>
+            </div>
+
+            <div class="campo">
+                <label for="crm_medico">Crm do Médico</label>
+                <input type="text" id="crm_medico" name="crm_medico" required>
+            </div>
+
+
+            
+            <button type="submit" class="btn-cadastrar">
+                Cadastrar
+            </button>
+            
+        </form>
+
+         <br><hr><br>
+
+        <form action="deletarpaciente.php" method="POST" class="formulario">
+
+            <div class="campo">
+                <label for="numero">Para Deletar a paciente, digite o CPF:</label>
+                <input type="text" id="cpf" name="cpf" required>
+
+            </div>
+
+            <button type="submit" class="btn-cadastrar">
+                Deletar
+            </button>
+
+            </button>
+        </form>
+
+    </main>
+
+</body>
+
+</html>
